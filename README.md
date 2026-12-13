@@ -1,4 +1,5 @@
-<img src="assets/hero.svg" width="100%" alt="Ahmed Khalid, software engineer in the UAE. The model talks. Code decides." />
+<h1 align="center">Hi, I’m Ahmed Khalid 👋</h1>
+<h3 align="center">Software Engineer &nbsp;·&nbsp; UAE</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/ah-khalid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -6,10 +7,42 @@
   <a href="mailto:ah.khalid.elamin@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">8+ years across banking, semi-government and SaaS. Currently exploring agentic workflows, guardrails, monitoring and LangChain.</p>
+## ✈️ [TravelerWay](https://github.com/ah-khalid-elamin/TravelerWay)
 
-<a href="https://github.com/ah-khalid-elamin/TravelerWay"><img src="assets/bento.svg" width="100%" alt="TravelerWay, a flight booking chat prototype. Exploring agentic workflows, guardrails, monitoring, LangChain and vector databases." /></a>
+Flight booking in a chat, on Telegram and WhatsApp, in Arabic and English. A prototype running in test mode.
 
-<p align="center"><a href="https://github.com/ah-khalid-elamin/TravelerWay"><b>Explore TravelerWay</b></a></p>
+```mermaid
+flowchart LR
+    A([💬 Chat]) --> B[🤖 n8n agent] --> C{{🔒 .NET API}} --> D[✈️ Duffel]
+    C --> E[💳 Stripe]
+```
 
-<img src="assets/stack.svg" width="100%" alt="C#, TypeScript, JavaScript, Python, Java, .NET, Spring Boot, React, Angular, Node.js, SQL Server, PostgreSQL, Oracle, MongoDB, Redis, Azure, Docker, Kubernetes, n8n, React Native" />
+## 🔭 Exploring
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%">⚙️<br/><b>Agentic workflows</b><br/><sub>Deterministic control</sub></td>
+    <td align="center" width="25%">🛡️<br/><b>Guardrails</b><br/><sub>Responsible AI</sub></td>
+    <td align="center" width="25%">📈<br/><b>Monitoring</b><br/><sub>Early failure signals</sub></td>
+    <td align="center" width="25%">🧠<br/><b>LangChain</b><br/><sub>With vector databases</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">👁️<br/><b>Computer vision</b><br/><sub>OpenCV and deep learning</sub></td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=arduino" width="24" alt="Arduino" /><br/><b>Microcontrollers</b><br/><sub>Embedded systems</sub></td>
+  </tr>
+</table>
+
+## 🛠️ Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,ts,js,py,react,angular,nodejs,mysql,postgres,mongodb,redis,azure,docker,kubernetes,jenkins,maven,git,github,linux,figma,opencv&perline=12" alt="C#, .NET, Java, Spring, TypeScript, JavaScript, Python, React, Angular, Node.js, MySQL, PostgreSQL, MongoDB, Redis, Azure, Docker, Kubernetes, Jenkins, Maven, Git, GitHub, Linux, Figma, OpenCV" />
+</p>
+
+| | |
+|---|---|
+| **Backend** | .NET Core, ASP.NET MVC, Entity Framework, Spring Boot, REST, SOAP, PL/SQL |
+| **Frontend** | Blazor, React, React Native, Angular, Redux, Syncfusion |
+| **Data** | SQL Server, Oracle, MySQL, Cosmos DB, MongoDB, Redis |
+| **Cloud and delivery** | Azure DevOps, Azure AD, Blob Storage, Docker, Kubernetes, CI/CD |
+| **AI** | RAG, agentic workflows, MCP, n8n, MongoDB Atlas, Spec-Kit |
+| **Practices** | Software design, TDD, unit testing, Scrum |
