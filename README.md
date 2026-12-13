@@ -7,6 +7,10 @@
   <a href="mailto:ah.khalid.elamin@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+## 👨‍💻 About me
+
+I’m a software engineer with 8+ years of experience across banking, semi-government and SaaS, building secure backends, system integrations and workflow automation. With a background in statistics and computer science, I’m currently exploring how to make AI agents safe and predictable, and tinkering with things that reach into the physical world.
+
 ## ✈️ [TravelerWay](https://github.com/ah-khalid-elamin/TravelerWay)
 
 Flight booking in a chat, on Telegram and WhatsApp, in Arabic and English. A prototype running in test mode.
@@ -29,6 +33,7 @@ flowchart LR
   <tr>
     <td align="center" width="25%">👁️<br/><b>Computer vision</b><br/><sub>OpenCV and deep learning</sub></td>
     <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=arduino" width="24" alt="Arduino" /><br/><b>Microcontrollers</b><br/><sub>Embedded systems</sub></td>
+    <td align="center" width="25%">🧊<br/><b>3D printing</b><br/><sub>From model to object</sub></td>
   </tr>
 </table>
 
@@ -38,11 +43,4 @@ flowchart LR
   <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,ts,js,py,react,angular,nodejs,mysql,postgres,mongodb,redis,azure,docker,kubernetes,jenkins,maven,git,github,linux,figma,opencv&perline=12" alt="C#, .NET, Java, Spring, TypeScript, JavaScript, Python, React, Angular, Node.js, MySQL, PostgreSQL, MongoDB, Redis, Azure, Docker, Kubernetes, Jenkins, Maven, Git, GitHub, Linux, Figma, OpenCV" />
 </p>
 
-| | |
-|---|---|
-| **Backend** | .NET Core, ASP.NET MVC, Entity Framework, Spring Boot, REST, SOAP, PL/SQL |
-| **Frontend** | Blazor, React, React Native, Angular, Redux, Syncfusion |
-| **Data** | SQL Server, Oracle, MySQL, Cosmos DB, MongoDB, Redis |
-| **Cloud and delivery** | Azure DevOps, Azure AD, Blob Storage, Docker, Kubernetes, CI/CD |
-| **AI** | RAG, agentic workflows, MCP, n8n, MongoDB Atlas, Spec-Kit |
-| **Practices** | Software design, TDD, unit testing, Scrum |
+<p align="center"><sub>Also SQL Server, Oracle, Blazor, React Native and n8n</sub></p>
